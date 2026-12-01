@@ -1,0 +1,6 @@
+{
+  "name": "TerraCraft — StarForge Interactive Studios",
+  "description": "TerraCraft is a next-generation 3D voxel sandbox and adventure game by StarForge Interactive Studios, created by Rajat Biswas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
